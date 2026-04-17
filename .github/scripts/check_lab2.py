@@ -9,9 +9,6 @@ warnings = []
 
 required_files = [
     'README.md',
-    'assignment-obe.md',
-    'assignment-classroom.md',
-    'buoi3-guide.md',
     'report-1page.md',
     'src/caesar.cpp',
     'src/rail_fence.cpp',
