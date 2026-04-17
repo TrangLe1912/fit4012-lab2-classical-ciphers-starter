@@ -46,7 +46,7 @@ Bài làm được xem là đạt khi:
 - có README, report và run log;
 - repo được tổ chức rõ ràng.
 
-## 6. Rubric đề xuất (10 điểm)
+## 6. Rubric (10 điểm)
 | Tiêu chí | Điểm |
 |---|---:|
 | Caesar Cipher: Q1–Q3 | 3 |
